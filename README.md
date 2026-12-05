@@ -9,25 +9,26 @@ I'm a second-year Bachelor of Computer Science (Hons.) student at Universiti Tek
 
 Interested in software development, database systems, and emerging AI technologies. I enjoy turning ideas into practical solutions while continuously improving my technical skills.
 
+
 ## Tech Stack
 
 ### Programming Languages
 
-![C++](https://img.shields.io/badge/C%2B%2B-334B70?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-334B70?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-334B70?style=flat-square&logoColor=white)
+<img src="https://skillicons.dev/icons?i=cpp,java&theme=dark" height="48" alt="C++ and Java"/>
+
+![SQL](https://img.shields.io/badge/SQL-334B70?style=for-the-badge&logoColor=white)
 
 ### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-334B70?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-334B70?style=flat-square&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" height="48" alt="HTML and CSS"/>
 
 ### Tools & Platforms
 
-![GitHub](https://img.shields.io/badge/GitHub-433878?style=flat-square&logo=github&logoColor=white)
-![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-433878?style=flat-square&logo=oracle&logoColor=white)
-![Microsoft Access](https://img.shields.io/badge/Microsoft_Access-433878?style=flat-square&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-433878?style=flat-square&logoColor=white)
+<img src="https://skillicons.dev/icons?i=github,vscode&theme=dark" height="48" alt="GitHub and VS Code"/>
+
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-433878?style=for-the-badge&logo=oracle&logoColor=white)
+![Microsoft Access](https://img.shields.io/badge/Microsoft_Access-433878?style=for-the-badge&logoColor=white)
+
 
 ## Featured Project
 
