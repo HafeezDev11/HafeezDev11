@@ -1,52 +1,56 @@
 
-<h1 align="center">Hi, I'm Hafizuddin Rozali</h1>
-
-<h3 align="center">Computer Science Student | Aspiring Software Developer</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Computer%20Science-6366F1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Malaysia-2563EB?style=for-the-badge"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,100:433878&height=200&section=header&text=Hafizuddin%20Rozali&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=55" alt="Profile header"/>
 </p>
 
 ## About Me
 
-I'm a Bachelor of Computer Science (Hons.) student at Universiti Teknologi MARA (UiTM), Malaysia.
+I'm a second-year Bachelor of Computer Science (Hons.) student at Universiti Teknologi MARA (UiTM), Malaysia.
 
-I'm passionate about software development, database systems, and technology. I enjoy learning new programming languages and building practical solutions through academic and personal projects.
+Interested in software development, database systems, and emerging AI technologies. I enjoy turning ideas into practical solutions while continuously improving my technical skills.
 
-- Currently pursuing a degree in Computer Science.
-- Exploring software and web development.
-- Interested in database management and system design.
-- Continuously improving my technical and problem-solving skills.
-
-## Languages & Technologies
+## Tech Stack
 
 ### Programming Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-6366F1?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-334B70?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-334B70?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334B70?style=flat-square&logoColor=white)
 
 ### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-334B70?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-334B70?style=flat-square&logo=css3&logoColor=white)
 
 ### Tools & Platforms
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_APEX-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Microsoft Access](https://img.shields.io/badge/Microsoft_Access-A4373A?style=for-the-badge&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-433878?style=flat-square&logo=github&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-433878?style=flat-square&logo=oracle&logoColor=white)
+![Microsoft Access](https://img.shields.io/badge/Microsoft_Access-433878?style=flat-square&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-433878?style=flat-square&logoColor=white)
 
-## Projects
+## Featured Project
 
-| Project | Technology |
-|---|---|
-| Staycation Reservation System | C++ |
-| Nasi Kandar Royale Database System | Oracle APEX, SQL |
-| Laundry Service System | Java |
-| Motorcycle E-Commerce Website | Web Development |
+### [Stay With Alpha — Reservation System](https://github.com/HafeezDev11/stay-with-alpha-reservation-system)
+
+A C++ console-based staycation reservation management system developed as an academic project.
+
+**Key Features**
+
+- Customer booking management
+- Automated payment calculations
+- Staff reporting
+- Persistent file storage
+
+![C++](https://img.shields.io/badge/C%2B%2B-334B70?style=flat-square&logo=cplusplus&logoColor=white)
+
+[View Repository](https://github.com/HafeezDev11/stay-with-alpha-reservation-system)
+
+## Currently Learning
+
+- Object-Oriented Programming (Java)
+- Web Development
+- AI-Assisted Software Development
 
 ## Education
 
@@ -56,10 +60,14 @@ Bachelor of Computer Science (Hons.)
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafizuddin-rozali/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafizuddin-rozali/)
 
 ---
 
 <p align="center">
-  Learning. Building. Improving.
+  <i>Learning. Building. Improving.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A5F,100:433878&height=100&section=footer" alt="Profile footer"/>
 </p>
